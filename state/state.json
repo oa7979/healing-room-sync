@@ -9,7 +9,7 @@
       },
       "m33:2027-01-26:2027-02-01": {
         "action": "kept-manual",
-        "at": "2026-12-04T22:21:23+09:00",
+        "at": "2026-12-05T22:31:19+09:00",
         "event_id": "ied57aqa0ne6pev3ruf3lugjuc@google.com",
         "sig": "7013ff6a6846cc45"
       },
@@ -60,13 +60,17 @@
   "last_run": {
     "add_to_m33": [],
     "add_to_zb": [],
-    "applied": [],
-    "at": "2026-12-05T22:21:18+09:00",
+    "applied": [
+      "캘린더 [삼삼엠투] 용산힐링룸 2027-01-26~2027-02-01 반영 (kept-manual)"
+    ],
+    "at": "2026-12-05T22:31:19+09:00",
     "gcal_event_keys": [
       "zb:2026-12-05:2027-01-19",
       "m33:2027-01-26:2027-02-01"
     ],
-    "gcal_todo_keys": [],
+    "gcal_todo_keys": [
+      "m33:2027-01-26:2027-02-01"
+    ],
     "mode": "apply",
     "price_changes": [],
     "problems": []
@@ -321,7 +325,7 @@
       "weekly_rent": 249000
     }
   },
-  "updated_at": "2026-12-05T13:21:25+00:00",
+  "updated_at": "2026-12-05T13:31:23+00:00",
   "version": 1,
   "zb": {
     "dates": {
