@@ -180,15 +180,19 @@
   "last_run": {
     "add_to_m33": [],
     "add_to_zb": [],
-    "applied": [],
-    "at": "2026-12-25T09:01:23+09:00",
+    "applied": [
+      "삼삼엠투 주 요금(임대료) 209,000원 반영 완료"
+    ],
+    "at": "2026-12-25T09:10:48+09:00",
     "gcal_event_keys": [
       "zb:2026-12-25:2027-01-19",
       "m33:2027-01-26:2027-02-01"
     ],
     "gcal_todo_keys": [],
     "mode": "apply",
-    "price_changes": [],
+    "price_changes": [
+      "삼삼엠투 주 요금(임대료) 209000"
+    ],
     "problems": []
   },
   "m33": {
@@ -438,10 +442,10 @@
     "fees": {
       "cleaning": 39000,
       "maintenance": 69000,
-      "weekly_rent": 229000
+      "weekly_rent": 209000
     }
   },
-  "updated_at": "2026-12-25T00:01:31+00:00",
+  "updated_at": "2026-12-25T00:10:51+00:00",
   "version": 1,
   "zb": {
     "dates": {
@@ -483,7 +487,7 @@
     "fees": {
       "cleaning": 39000,
       "maintenance": 69000,
-      "weekly_rent": 229000
+      "weekly_rent": 209000
     }
   }
 }
